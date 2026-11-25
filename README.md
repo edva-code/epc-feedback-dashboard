@@ -9,18 +9,19 @@ The dashboard has a tab for each form, with the leaderboard, the score distribut
 ## Case study results
 
 <!-- case-results:start -->
-Latest response 11/25/2026 17:41:15 · 370 reviews from 81 reviewers · 8 teams · average 9.04 · 33% rated 10 · 3% rated 7 or lower
+Latest response 11/25/2026 18:15:27 · 415 reviews from 83 reviewers · 9 teams · average 9.10 · 38% rated 10 · 3% rated 7 or lower
 
 | # | Team | Reviews | Avg | Adjusted | 6 | 7 | 8 | 9 | 10 | Share of 10s |
 |--:|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 1 | Banglai | 40 | 9.50 | 9.51 | 0 | 0 | 3 | 14 | 23 | 58% |
-| 2 | (em)pathetic | 48 | 9.44 | 9.40 | 0 | 0 | 6 | 15 | 27 | 56% |
-| 3 | Sisyphus | 46 | 9.30 | 9.34 | 0 | 0 | 5 | 22 | 19 | 41% |
-| 4 | BEAM | 49 | 9.16 | 9.15 | 0 | 2 | 8 | 19 | 20 | 41% |
-| 5 | VVT  ඞ⃢ඞ⃢ඞIIIඞ⃢ඞ | 43 | 9.02 | 9.04 | 0 | 2 | 7 | 22 | 12 | 28% |
-| 6 | Tortilla de Patatas | 51 | 8.80 | 8.78 | 0 | 4 | 13 | 23 | 11 | 22% |
-| 7 | Vilkai | 41 | 8.59 | 8.60 | 0 | 1 | 20 | 15 | 5 | 12% |
-| 8 | Etikos komisija | 52 | 8.58 | 8.58 | 0 | 2 | 24 | 20 | 6 | 12% |
+| 1 | weshop@vinted | 45 | 9.62 | 9.60 | 0 | 1 | 3 | 8 | 33 | 73% |
+| 2 | Banglai | 40 | 9.50 | 9.51 | 0 | 0 | 3 | 14 | 23 | 58% |
+| 3 | (em)pathetic | 48 | 9.44 | 9.41 | 0 | 0 | 6 | 15 | 27 | 56% |
+| 4 | Sisyphus | 46 | 9.30 | 9.34 | 0 | 0 | 5 | 22 | 19 | 41% |
+| 5 | BEAM | 49 | 9.16 | 9.17 | 0 | 2 | 8 | 19 | 20 | 41% |
+| 6 | VVT  ඞ⃢ඞ⃢ඞIIIඞ⃢ඞ | 43 | 9.02 | 9.03 | 0 | 2 | 7 | 22 | 12 | 28% |
+| 7 | Tortilla de Patatas | 51 | 8.80 | 8.79 | 0 | 4 | 13 | 23 | 11 | 22% |
+| 8 | Vilkai | 41 | 8.59 | 8.59 | 0 | 1 | 20 | 15 | 5 | 12% |
+| 9 | Etikos komisija | 52 | 8.58 | 8.58 | 0 | 2 | 24 | 20 | 6 | 12% |
 
 "Adjusted" removes reviewer luck: each score is compared with that reviewer's own average, then shifted back onto the overall average.
 <!-- case-results:end -->
@@ -30,13 +31,13 @@ Lecturer grades: Banglai 8.5 + 1 = **9.5**, Vilkai 6 + 1 = **7**, Sisyphus **9**
 ## Video results
 
 <!-- results:start -->
-Latest response 11/25/2026 17:35:03 · 1864 reviews from 103 reviewers · 21 teams · average 8.82 · 35% rated 10 · 13% rated 7 or lower
+Latest response 11/25/2026 18:13:57 · 1865 reviews from 103 reviewers · 21 teams · average 8.82 · 35% rated 10 · 13% rated 7 or lower
 
 | # | Team | Reviews | Avg | Adjusted | 6 | 7 | 8 | 9 | 10 | Share of 10s |
 |--:|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | 1 | (em)pathetic | 89 | 9.76 | 9.77 | 0 | 1 | 4 | 10 | 74 | 83% |
 | 2 | Sisyphus | 92 | 9.70 | 9.70 | 0 | 1 | 7 | 11 | 73 | 79% |
-| 3 | weshop@vinted | 90 | 9.66 | 9.62 | 1 | 0 | 6 | 15 | 68 | 76% |
+| 3 | weshop@vinted | 91 | 9.66 | 9.63 | 1 | 0 | 6 | 15 | 69 | 76% |
 | 4 | Banglai | 87 | 9.63 | 9.61 | 0 | 1 | 6 | 17 | 63 | 72% |
 | 5 | Communicators | 90 | 9.31 | 9.31 | 0 | 1 | 13 | 33 | 43 | 48% |
 | 6 | Zaibas | 92 | 9.20 | 9.20 | 1 | 0 | 10 | 50 | 31 | 34% |
@@ -48,8 +49,8 @@ Latest response 11/25/2026 17:35:03 · 1864 reviews from 103 reviewers · 21 tea
 | 12 | BEAM | 91 | 8.96 | 8.95 | 0 | 5 | 20 | 40 | 26 | 29% |
 | 13 | Team name | 86 | 8.80 | 8.78 | 0 | 8 | 22 | 35 | 21 | 24% |
 | 14 | Team Builders | 90 | 8.68 | 8.68 | 1 | 9 | 27 | 34 | 19 | 21% |
-| 15 | Lasagna | 72 | 8.60 | 8.56 | 0 | 2 | 35 | 25 | 10 | 14% |
-| 16 | Reflect | 89 | 8.57 | 8.56 | 5 | 10 | 25 | 27 | 22 | 25% |
+| 15 | Reflect | 89 | 8.57 | 8.56 | 5 | 10 | 25 | 27 | 22 | 25% |
+| 16 | Lasagna | 72 | 8.60 | 8.56 | 0 | 2 | 35 | 25 | 10 | 14% |
 | 17 | Tortilla de Patatas | 88 | 8.51 | 8.51 | 0 | 13 | 33 | 26 | 16 | 18% |
 | 18 | Komanda 5 | 90 | 8.33 | 8.34 | 2 | 14 | 37 | 26 | 11 | 12% |
 | 19 | A Moral Hazard | 94 | 8.33 | 8.33 | 4 | 12 | 41 | 23 | 14 | 15% |
