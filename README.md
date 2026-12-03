@@ -9,19 +9,22 @@ The dashboard has a tab for each form, with the leaderboard, the score distribut
 ## Case study results
 
 <!-- case-results:start -->
-Latest response 11/25/2026 18:15:27 · 415 reviews from 83 reviewers · 9 teams · average 9.10 · 38% rated 10 · 3% rated 7 or lower
+Latest response 12/2/2026 18:40:09 · 520 reviews from 90 reviewers · 12 teams · average 9.12 · 39% rated 10 · 3% rated 7 or lower
 
 | # | Team | Reviews | Avg | Adjusted | 6 | 7 | 8 | 9 | 10 | Share of 10s |
 |--:|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 1 | weshop@vinted | 45 | 9.62 | 9.60 | 0 | 1 | 3 | 8 | 33 | 73% |
-| 2 | Banglai | 40 | 9.50 | 9.51 | 0 | 0 | 3 | 14 | 23 | 58% |
-| 3 | (em)pathetic | 48 | 9.44 | 9.41 | 0 | 0 | 6 | 15 | 27 | 56% |
-| 4 | Sisyphus | 46 | 9.30 | 9.34 | 0 | 0 | 5 | 22 | 19 | 41% |
-| 5 | BEAM | 49 | 9.16 | 9.17 | 0 | 2 | 8 | 19 | 20 | 41% |
-| 6 | VVT  ඞ⃢ඞ⃢ඞIIIඞ⃢ඞ | 43 | 9.02 | 9.03 | 0 | 2 | 7 | 22 | 12 | 28% |
-| 7 | Tortilla de Patatas | 51 | 8.80 | 8.79 | 0 | 4 | 13 | 23 | 11 | 22% |
-| 8 | Vilkai | 41 | 8.59 | 8.59 | 0 | 1 | 20 | 15 | 5 | 12% |
-| 9 | Etikos komisija | 52 | 8.58 | 8.58 | 0 | 2 | 24 | 20 | 6 | 12% |
+| 1 | weshop@vinted | 45 | 9.62 | 9.64 | 0 | 1 | 3 | 8 | 33 | 73% |
+| 2 | Team name | 34 | 9.71 | 9.64 | 0 | 0 | 1 | 8 | 25 | 74% |
+| 3 | Banglai | 40 | 9.50 | 9.53 | 0 | 0 | 3 | 14 | 23 | 58% |
+| 4 | (em)pathetic | 48 | 9.44 | 9.41 | 0 | 0 | 6 | 15 | 27 | 56% |
+| 5 | Sisyphus | 46 | 9.30 | 9.36 | 0 | 0 | 5 | 22 | 19 | 41% |
+| 6 | BEAM | 49 | 9.16 | 9.15 | 0 | 2 | 8 | 19 | 20 | 41% |
+| 7 | Zaibas | 38 | 9.18 | 9.13 | 0 | 0 | 7 | 17 | 14 | 37% |
+| 8 | VVT  ඞ⃢ඞ⃢ඞIIIඞ⃢ඞ | 43 | 9.02 | 9.06 | 0 | 2 | 7 | 22 | 12 | 28% |
+| 9 | Tortilla de Patatas | 51 | 8.80 | 8.77 | 0 | 4 | 13 | 23 | 11 | 22% |
+| 10 | Vilkai | 41 | 8.59 | 8.62 | 0 | 1 | 20 | 15 | 5 | 12% |
+| 11 | A Moral Hazard | 33 | 8.64 | 8.60 | 0 | 5 | 10 | 10 | 8 | 24% |
+| 12 | Etikos komisija | 52 | 8.58 | 8.59 | 0 | 2 | 24 | 20 | 6 | 12% |
 
 "Adjusted" removes reviewer luck: each score is compared with that reviewer's own average, then shifted back onto the overall average.
 <!-- case-results:end -->
